@@ -5,16 +5,26 @@ A multi-page public information and media website for Hon. Olamijuwonlo Ayodeji 
 ## Stack
 - HTML, CSS and vanilla JavaScript
 - Node.js and Express
-- Static project media under `assets/images` and `assets/videos`
+- Project media in `assets/images` and `assets/videos`
 
 ## Pages
-- Home — overview and navigation
+- Home — overview, interactive photo panels and navigation
 - Profile — public profile details with independent source links
 - Constituency — Ogbomoso North, Ogbomoso South and Oriire
 - Public record — source links and an evidence checklist for updates
-- Photos & video — local image gallery and video archive
-- Campaign information — kept distinct from public-service information
-- Admin placeholder — intentionally inactive until secure authentication and database storage are implemented
+- Photos & video — local archive plus attributed external media references
+- Campaign information — separate campaign section featuring the supplied empowerment/solar footage
+- Admin placeholder — inactive until secure authentication and database storage are implemented
+
+## Motion and interaction
+- Scroll reveal and staggered split-text entrances
+- Typewriter text accent and kinetic marquee
+- Magnetic button movement
+- Expanding photo panels on larger screens
+- Desktop-only custom cursor and short trail
+- Image skeleton loading overlays
+- Page transitions and shared-element image lightbox transitions
+- Reduced-motion preference support
 
 ## Run locally
 Requires Node.js 20 or later.
@@ -34,8 +44,13 @@ npm run dev
 
 If PowerShell blocks npm scripts, use `npm.cmd install` and `npm.cmd start`, or set the current user's execution policy to `RemoteSigned`.
 
-## Media
-The Express server serves the repository's root `assets` folder at `/assets`. Videos use `preload="none"` and do not autoplay to avoid consuming data without the visitor's choice.
+## Media notes
+- The Express server serves the repository's `assets` folder at `/assets`.
+- Videos use `preload="none"` and do not autoplay.
+- The empowerment/solar MP4 is shown on the separate campaign-information page.
+- Other locally supplied public-service footage remains in the public gallery.
+- Online photo previews remain hosted by their original publishers and are linked to those sources. Confirm reuse permissions before production publication.
+- External video cards link to their original YouTube publishers rather than re-hosting the videos.
 
 ## Publishing and verification
 - This is an independent information platform, not an official National Assembly or APC website unless formally authorised.
