@@ -309,6 +309,7 @@ main{animation:pageEnter .55s ease both}
 @keyframes marqueeTravel{to{transform:translateX(-50%)}}
 .expanding-panels{display:flex;gap:10px;height:320px;margin-top:28px}
 .expanding-panel{position:relative;isolation:isolate;min-width:0;flex:1;border-radius:3px;overflow:hidden;background:#142f48;transition:flex .65s cubic-bezier(.2,.75,.2,1),filter .4s ease}
+.expanding-panel:nth-child(1){--panel-image:url("/assets/images/Olamijuwon_akala%207.jpg")}.expanding-panel:nth-child(2){--panel-image:url("/assets/images/olamijuwon_akala_2.jpg")}.expanding-panel:nth-child(3){--panel-image:url("/assets/images/Olamijuwon_lecture.jpg")}.expanding-panel:nth-child(4){--panel-image:url("/assets/images/Olamijuwon.jpg")}
 .expanding-panel:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,16,26,.08),rgba(5,16,26,.78)),var(--panel-image) center 30%/cover;transform:scale(1.01);transition:transform .8s ease;z-index:-1}
 .expanding-panel:hover,.expanding-panel:focus-visible{flex:2.7}
 .expanding-panel:hover:before,.expanding-panel:focus-visible:before{transform:scale(1.07)}
@@ -319,13 +320,11 @@ main{animation:pageEnter .55s ease both}
 .panel-info small{font-size:9px;letter-spacing:.08em;white-space:nowrap;color:#e3d4b8;opacity:0;transition:opacity .3s ease}
 .expanding-panel:hover .panel-info,.expanding-panel:focus-visible .panel-info{opacity:1;transform:translateY(0)}
 .expanding-panel:hover .panel-info small,.expanding-panel:focus-visible .panel-info small{opacity:1}
-.media-skeleton{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(100deg,#e8e5df 20%,#f7f5ef 38%,#e8e5df 58%);background-size:200% 100%;animation:skeletonShimmer 1.3s ease-in-out infinite}
-.media-skeleton img{position:relative;z-index:1}
-.media-skeleton:after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.55) 45%,transparent 70%);transform:translateX(-100%);animation:skeletonSweep 1.35s ease-in-out infinite}
-.media-skeleton.media-ready{animation:none;background:#e8e5df}
-.media-skeleton.media-ready:after{opacity:0;animation:none;transition:opacity .25s ease}
-@keyframes skeletonSweep{to{transform:translateX(100%)}}
-@keyframes skeletonShimmer{to{background-position:-200% 0}}
+.media-skeleton{position:relative;isolation:isolate;overflow:hidden}
+.media-skeleton-overlay{position:absolute;inset:0;z-index:4;pointer-events:none;background:linear-gradient(100deg,#e8e5df 20%,#f7f5ef 38%,#e8e5df 58%);background-size:200% 100%;animation:skeletonSweep 1.35s ease-in-out infinite}
+.media-skeleton.media-ready .media-skeleton-overlay{opacity:0;transition:opacity .25s ease}
+.gallery-image .image-zoom{z-index:5}
+@keyframes skeletonSweep{to{background-position:-200% 0}}
 .online-media-item{background:#fff;border:1px solid var(--line);min-width:0}
 .online-video-thumb{position:relative;display:block;overflow:hidden;background:#071522;aspect-ratio:16/9}
 .online-video-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
