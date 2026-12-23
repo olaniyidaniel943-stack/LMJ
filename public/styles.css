@@ -299,7 +299,8 @@ main{animation:pageEnter .55s ease both}
 .hero-type-line strong{color:var(--gold-light);font-weight:700;min-width:170px}
 .hero-type-line i{width:1px;height:13px;background:var(--gold);animation:typeCaret .8s steps(2,start) infinite}
 @keyframes typeCaret{to{opacity:0}}
-.split-word{display:inline-block;opacity:0;transform:translateY(110%);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.75,.2,1);transition-delay:calc(var(--word-index,0)*65ms)}
+.split-word{display:inline-block;opacity:0;transform:translateY(110%);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.75,.2,1)}
+.split-word:nth-child(1){transition-delay:0ms}.split-word:nth-child(2){transition-delay:65ms}.split-word:nth-child(3){transition-delay:130ms}.split-word:nth-child(4){transition-delay:195ms}.split-word:nth-child(5){transition-delay:260ms}.split-word:nth-child(6){transition-delay:325ms}.split-word:nth-child(7){transition-delay:390ms}
 .is-visible [data-split] .split-word{opacity:1;transform:translateY(0)}
 .kinetic-marquee{overflow:hidden;background:#e9e3d8;border-block:1px solid #ded5c6;padding:17px 0}
 .marquee-track{display:flex;width:max-content;animation:marqueeTravel 34s linear infinite}
