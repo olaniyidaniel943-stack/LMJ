@@ -7,11 +7,28 @@ const PORT = process.env.PORT || 3000;
 const publicDir = path.join(__dirname, "public");
 const assetsDir = path.join(__dirname, "assets");
 
-// Security headers. Static media is served from the project assets directory.
-app.use(helmet());
+// Allow only the local site plus Google Fonts for the typefaces used by the design.
+app.use(helmet({
+  contentSecurityPolicy: {
+    directives: {
+      defaultSrc: ["'self'"],
+      baseUri: ["'self'"],
+      connectSrc: ["'self'"],
+      fontSrc: ["'self'", "https://fonts.gstatic.com", "data:"],
+      formAction: ["'self'"],
+      frameAncestors: ["'self'"],
+      imgSrc: ["'self'", "data:"],
+      objectSrc: ["'none'"],
+      scriptSrc: ["'self'"],
+      scriptSrcAttr: ["'none'"],
+      styleSrc: ["'self'", "https://fonts.googleapis.com"]
+    }
+  }
+}));
 app.use(express.json({ limit: "20kb" }));
 app.use(express.urlencoded({ extended: false, limit: "20kb" }));
 
+// Serve the repository's local media folder at /assets.
 app.use("/assets", express.static(assetsDir, {
   fallthrough: false,
   maxAge: "1d",
@@ -25,7 +42,7 @@ app.get("/api/health", (_req, res) => {
   res.json({ status: "ok", application: "LMJ Public Information Platform" });
 });
 
-// Contact delivery is intentionally disabled until a verified recipient and mail provider are configured.
+// Contact delivery stays disabled until a verified recipient and email provider are configured.
 app.post("/api/contact", (_req, res) => {
   res.status(503).json({
     error: "The contact form is not connected yet. No message has been sent or stored."
