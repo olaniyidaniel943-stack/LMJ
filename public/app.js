@@ -175,6 +175,10 @@
     const host = image.parentElement;
     if (!host) return;
     host.classList.add("media-skeleton");
+    const overlay = document.createElement("span");
+    overlay.className = "media-skeleton-overlay";
+    overlay.setAttribute("aria-hidden", "true");
+    host.appendChild(overlay);
     const markLoaded = () => host.classList.add("media-ready");
     if (image.complete && image.naturalWidth > 0) markLoaded();
     else {
