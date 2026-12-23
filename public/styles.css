@@ -374,7 +374,7 @@ main{animation:pageEnter .55s ease both}
   .marquee-track{animation:none}
   .hero-type-line i{animation:none}
   .split-word{opacity:1;transform:none;transition:none}
-  .media-skeleton,.media-skeleton:after{animation:none}
+  .media-skeleton,.media-skeleton:after,.media-skeleton-overlay{animation:none}
   .cursor-orb,.cursor-trail{display:none}
   .expanding-panel,.button.magnetic{transition:none;translate:0 0}
 }
