@@ -51,8 +51,8 @@
     const phrase = element.textContent.trim();
     if (!phrase) return;
     element.setAttribute("aria-label", phrase);
-    element.innerHTML = phrase.split(/\s+/).map((word, index) =>
-      '<span class="split-word" aria-hidden="true" style="--word-index:' + index + '">' + word + '</span>'
+    element.innerHTML = phrase.split(/\s+/).map(word =>
+      '<span class="split-word" aria-hidden="true">' + word + '</span>'
     ).join(" ");
   });
 
@@ -108,7 +108,7 @@
 
   // Gentle magnetic response on desktop buttons.
   if (!reduceMotion && window.matchMedia("(pointer:fine)").matches) {
-    document.querySelectorAll("[data-magnetic]").forEach(button => {
+    document.querySelectorAll(".button").forEach(button => {
       button.addEventListener("pointermove", event => {
         const rect = button.getBoundingClientRect();
         const dx = event.clientX - (rect.left + rect.width / 2);
@@ -152,7 +152,8 @@
         targetX = trail.x;
         targetY = trail.y;
       });
-      raf = window.requestAnimationFrame(animateCursor);
+      const stillMoving = trails.some(trail => Math.abs(mouseX - trail.x) > 0.25 || Math.abs(mouseY - trail.y) > 0.25);
+      raf = stillMoving ? window.requestAnimationFrame(animateCursor) : 0;
     };
     document.addEventListener("pointermove", event => {
       mouseX = event.clientX;
