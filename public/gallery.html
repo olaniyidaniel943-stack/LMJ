@@ -1,11 +1,76 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Photo Gallery | LMJ</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/styles.css"></head>
-<body><div class="topline"><div class="container top-inner"><span>OGBOMOSO NORTH · OGBOMOSO SOUTH · ORIIRE</span><span>Oyo State, Nigeria</span></div></div>
-<header class="site-header"><div class="container nav-wrap"><a class="brand" href="/"><span class="brand-mark">LMJ</span><span class="brand-copy"><strong>PUBLIC INFORMATION</strong><small>Constituency & civic updates</small></span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav-links"><a href="/#about">About</a><a href="/#constituency">Constituency</a><a href="/#updates">Updates</a><a href="/gallery.html" aria-current="page">Gallery</a><a href="/#campaign">Campaign information</a><a class="nav-contact" href="/#contact">Contact</a></nav></div></header>
-<main><section class="gallery-hero"><div class="container"><p class="eyebrow">PHOTOGRAPHS & PUBLIC EVENTS</p><h1>Photo gallery</h1><p>Images shown here are linked to their published sources. Before using images on a public website, confirm the licence, permission and correct caption.</p></div></section>
-<section class="section"><div class="container"><div class="gallery-grid">
-<figure class="gallery-card"><a href="https://upload.wikimedia.org/wikipedia/commons/c/c9/Olajuwon_Akala.jpg" target="_blank" rel="noopener"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c9/Olajuwon_Akala.jpg" alt="Formal portrait of Hon. Olamijuwonlo Alao-Akala" loading="lazy"></a><figcaption><strong>Official portrait</strong><span>Source: Wikimedia Commons · <a href="https://commons.wikimedia.org/wiki/File:Olajuwon_Akala.jpg" target="_blank" rel="noopener">View source and licence</a></span></figcaption></figure>
-<figure class="gallery-card"><a href="https://nationalinsightnews.com/wp-content/uploads/2025/06/FB_IMG_1749351661561.jpg" target="_blank" rel="noopener"><img src="https://nationalinsightnews.com/wp-content/uploads/2025/06/FB_IMG_1749351661561.jpg" alt="Hon. Alao-Akala in the House of Representatives chamber" loading="lazy"></a><figcaption><strong>Legislative chamber photograph</strong><span>Source: National Insight News · <a href="https://nationalinsightnews.com/rep-olamijuwonlo-alao-akala-stepping-into-his-fathers-shoes-with-a-heart-for-the-people/" target="_blank" rel="noopener">View publication</a></span></figcaption></figure>
-<figure class="gallery-card"><a href="https://pbs.twimg.com/profile_images/1865080187752185856/tZAHjv_6_400x400.jpg" target="_blank" rel="noopener"><img src="https://pbs.twimg.com/profile_images/1865080187752185856/tZAHjv_6_400x400.jpg" alt="Profile photograph from the public X account" loading="lazy"></a><figcaption><strong>Public profile image</strong><span>Source: <a href="https://x.com/lamijuakala" target="_blank" rel="noopener">X profile</a></span></figcaption></figure>
-</div><p class="gallery-warning">Image availability on the internet does not automatically grant permission to reuse it. Obtain written permission or confirm an applicable open licence before public deployment. Captions and dates should be checked against the original source.</p></div></section></main>
-<footer><div class="container footer-inner"><div><strong>LMJ · PUBLIC INFORMATION</strong><p>Ogbomoso North · Ogbomoso South · Oriire</p></div><div><a href="/">Home</a><a href="/#campaign">Campaign information</a><a href="/admin.html">Admin</a></div><small>© <span id="year"></span> · Information should be verified before publication.</small></div></footer><script src="/app.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1d2e">
+  <meta name="description" content="Local photographs and video files in the LMJ public information project archive.">
+  <meta property="og:title" content="Photos & Video Archive | LMJ">
+  <meta property="og:description" content="Local photographs and video files in the LMJ public information project archive.">
+  <meta property="og:type" content="website">
+  <title>Photos & Video Archive | LMJ</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  
+</head>
+<body>
+
+<div class="topline"><div class="container top-inner"><span>OGBOMOSO NORTH <i>·</i> OGBOMOSO SOUTH <i>·</i> ORIIRE</span><span>OYO STATE, NIGERIA <b> / </b> INDEPENDENT INFORMATION PLATFORM</span></div></div>
+<div class="scroll-progress" aria-hidden="true"><span data-progress></span></div>
+<header class="site-header" data-header>
+  <div class="container nav-wrap">
+    <a class="brand" href="/" aria-label="LMJ information platform home"><span class="brand-mark">LMJ</span><span class="brand-copy"><strong>PUBLIC INFORMATION</strong><small>Constituency & civic updates</small></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="site-navigation" aria-label="Main navigation">
+      <a href="/">Home</a><a href="/profile.html">Profile</a><a href="/constituency.html">Constituency</a><a href="/updates.html">Public record</a><a href="/gallery.html" class="is-active" aria-current="page">Photos & video</a><a href="/campaign.html">Campaign information</a>
+    </nav>
+  </div>
+</header>
+<main id="main-content">
+<section class="page-hero page-hero-media">
+  <div class="container page-hero-grid"><div data-reveal><p class="eyebrow">MEDIA ARCHIVE</p><h1>Photos & video</h1><p>A local archive of portrait photographs, public appearances and video footage supplied with this project.</p></div><div class="page-hero-mark" aria-hidden="true">07<span>PHOTOS</span></div></div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="media-toolbar" data-reveal><div><p class="eyebrow eyebrow-dark">PHOTO COLLECTION</p><h2>Photographs</h2></div><div class="filter-group" role="group" aria-label="Filter media"><button class="filter-button is-selected" type="button" data-filter="all">All media</button><button class="filter-button" type="button" data-filter="photo">Photos</button><button class="filter-button" type="button" data-filter="video">Videos</button></div></div>
+    <div class="gallery-grid">
+      <article class="gallery-item" data-kind="photo" data-reveal><button class="gallery-image" type="button" data-lightbox data-src="/assets/images/Olajuwon_Akala.jpg" data-alt="Formal portrait of Hon. Olamijuwonlo Ayodeji Alao-Akala"><img src="/assets/images/Olajuwon_Akala.jpg" alt="Formal portrait of Hon. Olamijuwonlo Ayodeji Alao-Akala" loading="lazy"><span class="image-zoom">＋</span></button><div class="gallery-caption"><span>PORTRAIT</span><strong>Formal portrait</strong></div></article>
+      <article class="gallery-item" data-kind="photo" data-reveal data-delay="50"><button class="gallery-image" type="button" data-lightbox data-src="/assets/images/Olamijuwonlo_3.jpg" data-alt="Studio portrait of Hon. Alao-Akala"><img src="/assets/images/Olamijuwonlo_3.jpg" alt="Studio portrait of Hon. Alao-Akala" loading="lazy"><span class="image-zoom">＋</span></button><div class="gallery-caption"><span>PORTRAIT</span><strong>Studio portrait</strong></div></article>
+      <article class="gallery-item" data-kind="photo" data-reveal data-delay="100"><button class="gallery-image" type="button" data-lightbox data-src="/assets/images/olamijuwon_akala_2.jpg" data-alt="Traditional attire portrait of Hon. Alao-Akala"><img src="/assets/images/olamijuwon_akala_2.jpg" alt="Traditional attire portrait of Hon. Alao-Akala" loading="lazy"><span class="image-zoom">＋</span></button><div class="gallery-caption"><span>PORTRAIT</span><strong>Traditional portrait</strong></div></article>
+      <article class="gallery-item" data-kind="photo" data-reveal><button class="gallery-image" type="button" data-lightbox data-src="/assets/images/Olamijuwon_lecture.jpg" data-alt="Hon. Alao-Akala at a speaking engagement"><img src="/assets/images/Olamijuwon_lecture.jpg" alt="Hon. Alao-Akala at a speaking engagement" loading="lazy"><span class="image-zoom">＋</span></button><div class="gallery-caption"><span>PUBLIC APPEARANCE</span><strong>Speaking engagement</strong></div></article>
+      <article class="gallery-item" data-kind="photo" data-reveal data-delay="50"><button class="gallery-image" type="button" data-lightbox data-src="/assets/images/Olamijuwon_akala%207.jpg" data-alt="Public appearance photograph from the local media archive"><img src="/assets/images/Olamijuwon_akala%207.jpg" alt="Public appearance photograph from the local media archive" loading="lazy"><span class="image-zoom">＋</span></button><div class="gallery-caption"><span>PUBLIC APPEARANCE</span><strong>Event photograph</strong></div></article>
+      <article class="gallery-item" data-kind="photo" data-reveal data-delay="100"><button class="gallery-image" type="button" data-lightbox data-src="/assets/images/Olamijuwon%204.jpg" data-alt="Photograph from the local media archive"><img src="/assets/images/Olamijuwon%204.jpg" alt="Photograph from the local media archive" loading="lazy"><span class="image-zoom">＋</span></button><div class="gallery-caption"><span>MEDIA ARCHIVE</span><strong>Public photograph</strong></div></article>
+      <article class="gallery-item" data-kind="photo" data-reveal><button class="gallery-image" type="button" data-lightbox data-src="/assets/images/Olamijuwon.jpg" data-alt="Photograph from the local media archive"><img src="/assets/images/Olamijuwon.jpg" alt="Photograph from the local media archive" loading="lazy"><span class="image-zoom">＋</span></button><div class="gallery-caption"><span>MEDIA ARCHIVE</span><strong>Public photograph</strong></div></article>
+    </div>
+    <p class="media-disclaimer">The photographs are loaded from the project's own assets folder. Confirm the date, event caption and permission for each image before public release.</p>
+  </div>
+</section>
+<section class="section section-paper">
+  <div class="container">
+    <div class="section-heading" data-reveal><div><p class="eyebrow eyebrow-dark">VIDEO COLLECTION</p><h2>Video footage</h2></div><p class="section-heading-copy">Videos load only when the visitor chooses to play them.</p></div>
+    <div class="video-grid">
+      <article class="video-card" data-kind="video" data-reveal><div class="video-frame"><video controls preload="none" playsinline><source src="/assets/videos/Visiting_kidnapped_vitim_family.mp4" type="video/mp4">Your browser does not support MP4 video.</video></div><div class="video-caption"><span>03:18 · MP4</span><strong>Family visit footage</strong><p>Confirm the event date and approved caption before publication.</p></div></article>
+      <article class="video-card" data-kind="video" data-reveal data-delay="70"><div class="video-frame"><video controls preload="none" playsinline><source src="/assets/videos/empowerment_solar.mp4" type="video/mp4">Your browser does not support MP4 video.</video></div><div class="video-caption"><span>00:14 · MP4</span><strong>Solar programme footage</strong><p>Project details and implementation status require a source record.</p></div></article>
+      <article class="video-card" data-kind="video" data-reveal data-delay="140"><div class="video-frame"><video controls preload="none" playsinline><source src="/assets/videos/rasing_motion_in_house.mp4" type="video/mp4">Your browser does not support MP4 video.</video></div><div class="video-caption"><span>02:55 · MP4</span><strong>House motion footage</strong><p>Verify the motion title, date and official record before adding details.</p></div></article>
+      <article class="video-card" data-kind="video" data-reveal><div class="video-frame"><video controls preload="none" playsinline><source src="/assets/videos/visiting_market.mp4" type="video/mp4">Your browser does not support MP4 video.</video></div><div class="video-caption"><span>01:33 · MP4</span><strong>Market visit footage</strong><p>Confirm the market, location and date before publication.</p></div></article>
+    </div>
+    <p class="media-disclaimer">Campaign footage is shown on the separate campaign-information page to keep it distinct from public-service media.</p>
+  </div>
+</section>
+<dialog class="lightbox" id="image-lightbox" aria-label="Image preview"><button class="lightbox-close" type="button" data-lightbox-close aria-label="Close image preview">×</button><img src="" alt="" data-lightbox-image></dialog></main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand"><a class="brand brand-light" href="/"><span class="brand-mark">LMJ</span><span class="brand-copy"><strong>PUBLIC INFORMATION</strong><small>Ogbomoso North · Ogbomoso South · Oriire</small></span></a><p>An independent information platform. It is not an official National Assembly or APC website unless formally authorised.</p></div>
+    <div><h3>Explore</h3><a href="/profile.html">Profile</a><a href="/constituency.html">Constituency</a><a href="/updates.html">Public record</a></div>
+    <div><h3>Media & notices</h3><a href="/gallery.html">Photos & video</a><a href="/campaign.html">Campaign information</a><a href="https://orderpaper.ng/voter/candidate?id=ALAO-OLAMIJUWONLO-AYODEJI-3533" target="_blank" rel="noopener noreferrer">Public profile source ↗</a></div>
+  </div>
+  <div class="container footer-bottom"><span>© <span id="year"></span> LMJ Information Platform</span><span>Verify dates, captions and public claims against original records.</span></div>
+</footer>
+<button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
+<script src="/app.js" defer></script>
+</body>
+</html>
